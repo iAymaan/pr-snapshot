@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="قارن صور الواجهة قبل التغيير وبعده على مقاسي الموبايل والديسكتوب.">
+<title>PR Snapshot | راجع تغييرات الواجهة بالصور</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" dir="ltr" href="./"><img src="logo.png" alt="" width="32" height="32">PR Snapshot</a><a href="https://github.com/iAymaan/pr-snapshot">GitHub ↗</a></nav></header>
+<main class="wrap">
+<section class="hero"><img src="logo.png" alt="" width="80" height="80"><h1>راجع تغييرات الواجهة بالصور</h1><p>قارن صور الواجهة قبل التغيير وبعده على مقاسي الموبايل والديسكتوب.</p></section>
+<section class="panel">
+  <h2>مقارنة مثال من مشروع تجريبي</h2>
+  <div class="controls">
+    <label>المقاس <select id="size"><option value="desktop">ديسكتوب · 1440 × 900</option><option value="mobile">موبايل · 390 × 844</option></select></label>
+    <a href="samples/index.html">افتح تقرير المثال ↗</a>
+  </div>
+  <div class="cols" id="comparison">
+    <figure><figcaption>قبل التغيير</figcaption><a id="before-link" href="samples/before-desktop.png"><img id="before" src="samples/before-desktop.png" alt="واجهة المشروع قبل التغيير"></a></figure>
+    <figure><figcaption>بعد التغيير</figcaption><a id="after-link" href="samples/after-desktop.png"><img id="after" src="samples/after-desktop.png" alt="واجهة المشروع بعد التغيير"></a></figure>
+  </div>
+</section>
+<section class="panel">
+  <h2>أضف الفحص إلى GitHub Actions</h2>
+  <p>بعد تجهيز نسختين ثابتتين من الواجهة، تلتقط الأداة أربع صور وترفعها مع تقرير قابل للفتح من نتائج التشغيل.</p>
+  <pre dir="ltr"><code>- uses: iAymaan/pr-snapshot@main
+  with:
+    before: before/dist
+    after: after/dist
+    route: /</code></pre>
+  <a href="https://github.com/iAymaan/pr-snapshot#github-actions">خطوات الإعداد على GitHub ↗</a>
+</section>
+
+</main>
+<footer class="wrap"><a href="https://github.com/iAymaan/pr-snapshot/blob/main/LICENSE">MIT</a><span>PR Snapshot</span></footer>
+</body>
+</html>
